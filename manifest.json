@@ -1,0 +1,42 @@
+{
+  "launcherName": "ProbStore",
+  "schemaVersion": 1,
+  "games": [
+    {
+      "id": "unknocked",
+      "title": "UnKnocked",
+      "tagline": "Official builds and archived versions by NotProbability.",
+      "description": "Download any version of UnKnocked and keep multiple versions installed side-by-side.",
+      "developer": "NotProbability",
+      "genre": "Game",
+      "coverUrl": "",
+      "bannerUrl": "",
+      "accentColor": "#6366f1",
+      "defaultVersion": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "channel": "stable",
+          "releaseDate": "2026-12-30",
+          "notes": "Initial release. Replace the zip URLs and executable names with your actual build files.",
+          "builds": {
+            "windows": {
+              "url": "https://github.com/NotProbability/ProbStore/releases/download/unknocked-v1.0.0/UnKnocked-windows.zip",
+              "executable": "UnKnocked.exe",
+              "sha256": "",
+              "sizeBytes": 0,
+              "args": []
+            },
+            "linux": {
+              "url": "https://github.com/NotProbability/ProbStore/releases/download/unknocked-v1.0.0/UnKnocked-linux.zip",
+              "executable": "UnKnocked.x86_64",
+              "sha256": "",
+              "sizeBytes": 0,
+              "args": []
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
