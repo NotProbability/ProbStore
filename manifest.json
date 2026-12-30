@@ -9,8 +9,13 @@
       "description": "Download any version of UnKnocked and keep multiple versions installed side-by-side.",
       "developer": "NotProbability",
       "genre": "Horror",
-      "coverUrl": "",
-      "bannerUrl": "",
+      "coverUrl": "https://raw.githubusercontent.com/NotProbability/ProbStore/main/art/Screenshot_20261230_165928.png",
+      "bannerUrl": "https://raw.githubusercontent.com/NotProbability/ProbStore/main/art/Screenshot_20261230_165954.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/NotProbability/ProbStore/main/art/Screenshot_20261230_170015.png",
+        "https://raw.githubusercontent.com/NotProbability/ProbStore/main/art/Screenshot_20261230_165954.png",
+        "https://raw.githubusercontent.com/NotProbability/ProbStore/main/art/Screenshot_20261230_170044.png"
+      ],
       "accentColor": "#6366f1",
       "defaultVersion": "2.20",
       "versions": [
@@ -26,13 +31,6 @@
               "sha256": "",
               "sizeBytes": 0,
               "args": []
-              "coverUrl": "https://github.com/NotProbability/ProbStore/blob/main/art/Screenshot_20261230_165928.png?raw=true",
-              "bannerUrl": "https://github.com/NotProbability/ProbStore/blob/main/art/Screenshot_20261230_165954.png?raw=true",
-              "screenshots": [
-                "https://github.com/NotProbability/ProbStore/blob/main/art/Screenshot_20261230_170015.png?raw=true",
-                "https://github.com/NotProbability/ProbStore/blob/main/art/Screenshot_20261230_165954.png?raw=true",
-                "https://github.com/NotProbability/ProbStore/blob/main/art/Screenshot_20261230_170044.png?raw=true"
-              ],
             },
             "linux": {
               "url": "https://github.com/NotProbability/ProbStore/releases/download/UnKnocked/UnKnocked.Linux--V2.20.zip",
