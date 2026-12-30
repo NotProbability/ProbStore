@@ -21,7 +21,7 @@
           "notes": "Initial release. Replace the zip URLs and executable names with your actual build files.",
           "builds": {
             "windows": {
-              "url": "https://github.com/NotProbability/ProbStore/releases/download/UnKnocked/UnKnocked.Linux--V2.20.zip",
+              "url": "https://github.com/NotProbability/ProbStore/releases/download/UnKnocked/UnKnocked.Windows--V2.20.zip",
               "executable": "UnKnocked.exe",
               "sha256": "",
               "sizeBytes": 0,
