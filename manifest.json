@@ -26,6 +26,13 @@
               "sha256": "",
               "sizeBytes": 0,
               "args": []
+              "coverUrl": "https://github.com/NotProbability/ProbStore/blob/main/art/Screenshot_20261230_165928.png?raw=true",
+              "bannerUrl": "https://github.com/NotProbability/ProbStore/blob/main/art/Screenshot_20261230_165954.png?raw=true",
+              "screenshots": [
+                "https://github.com/NotProbability/ProbStore/blob/main/art/Screenshot_20261230_170015.png?raw=true",
+                "https://github.com/NotProbability/ProbStore/blob/main/art/Screenshot_20261230_165954.png?raw=true",
+                "https://github.com/NotProbability/ProbStore/blob/main/art/Screenshot_20261230_170044.png?raw=true"
+              ],
             },
             "linux": {
               "url": "https://github.com/NotProbability/ProbStore/releases/download/UnKnocked/UnKnocked.Linux--V2.20.zip",
