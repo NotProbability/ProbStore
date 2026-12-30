@@ -28,7 +28,7 @@
               "args": []
             },
             "linux": {
-              "url": "https://github.com/NotProbability/ProbStore/releases/download/unknocked-v1.0.0/UnKnocked-linux.zip",
+              "url": "https://github.com/NotProbability/ProbStore/releases/download/UnKnocked/UnKnocked.Linux--V2.20.zip",
               "executable": "UnKnocked.x86_64",
               "sha256": "",
               "sizeBytes": 0,
