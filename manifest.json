@@ -17,10 +17,10 @@
         "https://raw.githubusercontent.com/NotProbability/ProbStore/main/art/Screenshot_20261230_170044.png"
       ],
       "accentColor": "#6366f1",
-      "defaultVersion": "2.20",
+      "defaultVersion": "2.3.0",
       "versions": [
         {
-          "version": "2.20",
+          "version": "2.2.0",
           "channel": "stable",
           "releaseDate": "2026-12-30",
           "notes": "Idk lil bro",
@@ -35,6 +35,26 @@
             "linux": {
               "url": "https://github.com/NotProbability/ProbStore/releases/download/UnKnocked/UnKnocked.Linux--V2.20.zip",
               "executable": "UnKnocked.x86_64",
+              "sha256": "",
+              "sizeBytes": 0,
+              "args": []
+            }
+        {
+          "version": "2.3.0",
+          "channel": "stable",
+          "releaseDate": "2026-12-30",
+          "notes": "Notice my wisdom",
+          "builds": {
+            "windows": {
+              "url": "https://github.com/NotProbability/ProbStore/releases/download/UnKnocked-v1.2.0/UnKnocked-v2.3.0.Windows.zip",
+              "executable": "UnKnocked.exe",
+              "sha256": "",
+              "sizeBytes": 0,
+              "args": []
+            },
+            "linux": {
+              "url": "https://github.com/NotProbability/ProbStore/releases/download/UnKnocked-v1.2.0/UnKnocked-v2.3.0.Linux.zip",
+              "executable": "Night Inventory.x86_64",
               "sha256": "",
               "sizeBytes": 0,
               "args": []
