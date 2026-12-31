@@ -20,26 +20,6 @@
       "defaultVersion": "2.3.0",
       "versions": [
         {
-          "version": "2.2.0",
-          "channel": "stable",
-          "releaseDate": "2026-12-30",
-          "notes": "Idk lil bro",
-          "builds": {
-            "windows": {
-              "url": "https://github.com/NotProbability/ProbStore/releases/download/UnKnocked/UnKnocked.Windows--V2.20-FIXED.zip",
-              "executable": "UnKnocked.exe",
-              "sha256": "",
-              "sizeBytes": 0,
-              "args": []
-            },
-            "linux": {
-              "url": "https://github.com/NotProbability/ProbStore/releases/download/UnKnocked/UnKnocked.Linux--V2.20.zip",
-              "executable": "UnKnocked.x86_64",
-              "sha256": "",
-              "sizeBytes": 0,
-              "args": []
-            }
-        {
           "version": "2.3.0",
           "channel": "stable",
           "releaseDate": "2026-12-30",
@@ -60,6 +40,30 @@
               "args": []
             }
           }
+        },
+        {
+          "version": "2.2.0",
+          "channel": "stable",
+          "releaseDate": "2026-12-30",
+          "notes": "Idk lil bro",
+          "builds": {
+            "windows": {
+              "url": "https://github.com/NotProbability/ProbStore/releases/download/UnKnocked/UnKnocked.Windows--V2.20-FIXED.zip",
+              "executable": "UnKnocked.exe",
+              "sha256": "",
+              "sizeBytes": 0,
+              "args": []
+            },
+            "linux": {
+              "url": "https://github.com/NotProbability/ProbStore/releases/download/UnKnocked/UnKnocked.Linux--V2.20.zip",
+              "executable": "UnKnocked.x86_64",
+              "sha256": "",
+              "sizeBytes": 0,
+              "args": []
+            }
+          }
         }
-      }
+      ]
     }
+  ]
+}
